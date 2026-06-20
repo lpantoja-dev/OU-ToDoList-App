@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "OU To Do List",
+    "slug": "ou-todo-list-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/ou-logo.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/ou-logo.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#841617"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": { "supportsTablet": true },
+    "android": { "adaptiveIcon": { "foregroundImage": "./assets/ou-logo.png", "backgroundColor": "#841617" } },
+    "web": { "favicon": "./assets/ou-logo.png" }
+  }
+}
